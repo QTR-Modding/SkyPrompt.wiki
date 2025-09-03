@@ -12,7 +12,7 @@ Nexus Link: https://www.nexusmods.com/skyrimspecialedition/mods/148703
 | Native SKSE DLL (C++ ) | https://github.com/QTR-Modding/SkyPromptAPI/wiki/SkyPrompt-API-Tutorial-(cpp) |
 | Papyrus / Script | https://github.com/QTR-Modding/SkyPromptAPI/wiki/SkyPrompt-API-Tutorial-(Papyrus) |
 
-These tutorials show how to register prompts, manage interaction states, customize visuals, and tap into advanced features (progress circles, attachment, cycling, etc.).
+These tutorials show how to register prompts, manage interaction states, customize visuals, and tap into advanced features.
 
 ---
 
